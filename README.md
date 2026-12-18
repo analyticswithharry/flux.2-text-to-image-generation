@@ -18,7 +18,7 @@
 
 ---
 
-<h2><img src="https://api.iconify.design/lucide:sparkles.svg?color=%230969da" width="22" height="22" align="absmiddle"> Features</h2>
+<h2> Features</h2>
 
 - Runs fully offline on a Mac (Apple Silicon, Metal backend)
 - Low-memory friendly: quantised models, CPU offloading and VAE tiling
