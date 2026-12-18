@@ -135,6 +135,6 @@ Timings vary with prompt length, available memory and background apps.
 - [FLUX.2 klein](https://huggingface.co/black-forest-labs) by Black Forest Labs
 - [Qwen3](https://huggingface.co/Qwen) text encoder by the Alibaba Qwen team
 
-<h2><img src="https://api.iconify.design/lucide:scale.svg?color=%230969da" width="22" height="22" align="absmiddle"> License</h2>
+<h2>License</h2>
 
 Notebook code: add your preferred license (e.g. MIT). Model weights are subject to their own licenses, so check the original model pages before any commercial use.
