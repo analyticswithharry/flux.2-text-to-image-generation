@@ -26,7 +26,7 @@
 - Simple `generate()` helper: prompt, size and seed in, image out
 - Outputs saved as PNG with the seed in the filename, so results are reproducible
 
-<h2><img src="https://api.iconify.design/lucide:cpu.svg?color=%230969da" width="22" height="22" align="absmiddle"> Models</h2>
+<h2> Models</h2>
 
 | Part | File | Size |
 |------|------|------|
@@ -36,7 +36,7 @@
 
 Download them into a folder named `FLUX.2-klein-4B-GGUF` (for example from Hugging Face). The notebook searches the working directory and its parents for that folder.
 
-<h2><img src="https://api.iconify.design/lucide:clipboard-check.svg?color=%230969da" width="22" height="22" align="absmiddle"> Requirements</h2>
+<h2>Requirements</h2>
 
 - Mac with Apple Silicon (M1 or later)
 - macOS with Python 3.9+
@@ -47,7 +47,7 @@ Download them into a folder named `FLUX.2-klein-4B-GGUF` (for example from Huggi
   brew install cmake
   ```
 
-<h2><img src="https://api.iconify.design/lucide:folder-tree.svg?color=%230969da" width="22" height="22" align="absmiddle"> Project structure</h2>
+<h2>Project structure</h2>
 
 ```
 Flux/
@@ -62,7 +62,7 @@ Flux/
 
 The `sd-cli` binary is stored in `~/sd-cli-bin/` (or `~/stable-diffusion.cpp/build/bin/` if you build from source).
 
-<h2><img src="https://api.iconify.design/lucide:rocket.svg?color=%230969da" width="22" height="22" align="absmiddle"> Getting started</h2>
+<h2>Getting started</h2>
 
 1. **Clone this repo**
    ```bash
@@ -78,7 +78,7 @@ The `sd-cli` binary is stored in `~/sd-cli-bin/` (or `~/stable-diffusion.cpp/bui
    5. Define `generate()`
    6. Generate images
 
-<h2><img src="https://api.iconify.design/lucide:terminal.svg?color=%230969da" width="22" height="22" align="absmiddle"> Usage</h2>
+<h2> Usage</h2>
 
 ```python
 generate("a cozy wooden cabin in a snowy forest at dusk, warm light in the windows, cinematic",
@@ -100,7 +100,7 @@ Images are saved to `flux_outputs/flux_<timestamp>_<seed>.png` and displayed inl
 - `--offload-to-cpu` when `OFFLOAD_TO_CPU = True`
 - `-t 4` CPU threads
 
-<h2><img src="https://api.iconify.design/lucide:timer.svg?color=%230969da" width="22" height="22" align="absmiddle"> Example timings</h2>
+<h2>Example timings</h2>
 
 Measured on a MacBook with Apple Silicon:
 
@@ -112,14 +112,14 @@ Measured on a MacBook with Apple Silicon:
 
 Timings vary with prompt length, available memory and background apps.
 
-<h2><img src="https://api.iconify.design/lucide:image.svg?color=%230969da" width="22" height="22" align="absmiddle"> Example prompts</h2>
+<h2>Example prompts</h2>
 
 - **Studio shot:** `a cat holding a sign that says Harry, studio photo, soft light`
 - **Landscape:** `a cozy wooden cabin in a snowy forest at dusk, warm light in the windows, cinematic`
 - **Sci-fi:** `two astronauts playing basketball on the surface of Mars, cinematic, photorealistic`
 - **Fine art:** `an elegant woman in the style of a Renaissance oil painting, Tudor dress, English countryside`
 
-<h2><img src="https://api.iconify.design/lucide:wrench.svg?color=%230969da" width="22" height="22" align="absmiddle"> Troubleshooting</h2>
+<h2>Troubleshooting</h2>
 
 | Problem | Fix |
 |---------|-----|
@@ -129,7 +129,7 @@ Timings vary with prompt length, available memory and background apps.
 | Binary flags changed (the project updates often) | Run `~/sd-cli-bin/sd-cli --help` and adjust the command in `generate()` |
 | macOS blocks the binary | Right-click it in Finder, choose Open, or run `xattr -d com.apple.quarantine ~/sd-cli-bin/sd-cli` |
 
-<h2><img src="https://api.iconify.design/lucide:heart-handshake.svg?color=%230969da" width="22" height="22" align="absmiddle"> Acknowledgements</h2>
+<h2> Acknowledgements</h2>
 
 - [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp) by leejet
 - [FLUX.2 klein](https://huggingface.co/black-forest-labs) by Black Forest Labs
